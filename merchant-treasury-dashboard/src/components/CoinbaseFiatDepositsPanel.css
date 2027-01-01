@@ -1,0 +1,39 @@
+/* Generated using AppDeploy UI skill */
+.fiat-panel{padding:24px;margin:0 0 24px;background:linear-gradient(145deg,#17251f,#101a17);border:1px solid #35483d;color:#e8f0e9}
+.fiat-head{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.fiat-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#a8e3c5;background:#294334}
+.fiat-title{min-width:0}.fiat-title>span,.fiat-section-title{font:10px 'DM Mono',monospace;letter-spacing:1.3px;color:#9bd8b8}
+.fiat-title h2{font-size:19px;margin:4px 0;color:#eef5ef}.fiat-title p{font-size:12px;color:#9aaba0;margin:0}
+.fiat-env{margin-left:auto;border:1px solid #8a6a3d;border-radius:99px;padding:6px 10px;color:#f0d29a;background:#3a3021;font:10px 'DM Mono',monospace;white-space:nowrap}
+.fiat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.fiat-state{padding:13px;border:1px solid #35483d;border-radius:10px;background:#0d1712}
+.fiat-state span,.fiat-state strong{display:block}.fiat-state span{font-size:11px;color:#91a397;margin-bottom:7px}.fiat-state strong{font-size:12px}.fiat-ok{color:#a8e3c5}.fiat-wait{color:#e7c27f}
+.fiat-callout{display:flex;gap:10px;padding:13px;margin:10px 0;border:1px solid #5b4b31;border-radius:10px;color:#e7c27f;background:#342b1d}
+.fiat-callout div,.fiat-callout b,.fiat-callout span{display:block}.fiat-callout b{font-size:12px;color:#f1d9a8;margin-bottom:4px}.fiat-callout span{font-size:11px;color:#b8b6a6;line-height:1.5}
+.fiat-section{border-top:1px solid #35483d;margin-top:20px;padding-top:18px}
+.fiat-section-title{display:flex;align-items:center;gap:8px;color:#a8e3c5;font-size:11px}
+.fiat-section-title b{color:#e5eee7;font:600 12px system-ui;letter-spacing:0}
+.fiat-section>p{font-size:11px;line-height:1.55;color:#9aaba0;margin:8px 0 13px}
+.fiat-section label{display:flex;flex-direction:column;gap:6px;color:#9aaba0;font-size:11px;min-width:0}
+.fiat-section input:not([type=checkbox]){width:100%;box-sizing:border-box;padding:10px 11px;border:1px solid #3a5043;border-radius:8px;background:#0c1510;color:#e8f0e9;font:12px 'DM Mono',monospace}
+.fiat-form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fiat-consent{display:flex!important;flex-direction:row!important;align-items:flex-start;gap:9px!important;margin:14px 0;color:#c3cec6!important;line-height:1.5}
+.fiat-consent input{margin-top:2px;accent-color:#83cba3}
+.fiat-primary,.fiat-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 13px;border-radius:8px;font-size:11px;font-weight:650;cursor:pointer}
+.fiat-primary{border:1px solid #76b890;background:#9bd8b8;color:#102219}
+.fiat-secondary{border:1px solid #405749;background:#1a2b21;color:#c8dfd0}
+.fiat-primary:disabled,.fiat-secondary:disabled{opacity:.45;cursor:not-allowed}
+.fiat-result{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;padding:12px;border:1px solid #3a5043;border-radius:9px;background:#0d1712;font-size:11px;color:#b6c7bc}
+.fiat-result b{color:#a8e3c5}.fiat-result code{font-size:10px;overflow-wrap:anywhere;color:#e7eee8}
+.fiat-bank-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.fiat-bank-grid>div{padding:10px;border:1px solid #35483d;border-radius:8px;background:#0d1712;min-width:0}
+.fiat-bank-grid span,.fiat-bank-grid b{display:block;overflow-wrap:anywhere}.fiat-bank-grid span{font-size:10px;color:#91a397;margin-bottom:5px}.fiat-bank-grid b{font:11px 'DM Mono',monospace;color:#e3eee6}
+.fiat-action-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.fiat-pill-active,.fiat-pill-pending{margin-left:auto;padding:4px 8px;border-radius:99px;font-size:9px;letter-spacing:.8px}
+.fiat-pill-active{color:#a8e3c5;background:#234331}.fiat-pill-pending{color:#e7c27f;background:#43351f}
+.fiat-message,.fiat-error{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:11px;border-radius:8px;font-size:11px;line-height:1.5}
+.fiat-message{border:1px solid #365d42;background:#1a3022;color:#b8e8ca}.fiat-error{border:1px solid #704335;background:#3a211b;color:#ffc0a9}
+.fiat-safety{display:flex;gap:9px;margin-top:20px;padding-top:15px;border-top:1px solid #35483d;color:#9aaba0;font-size:10px;line-height:1.6}.fiat-safety svg{flex:0 0 auto;color:#a8e3c5}
+.fiat-spin{animation:fiat-spin 1s linear infinite}@keyframes fiat-spin{to{transform:rotate(360deg)}}
+@media(max-width:700px){.fiat-panel{padding:16px}.fiat-grid{grid-template-columns:1fr 1fr}.fiat-form-grid{grid-template-columns:1fr 1fr}.fiat-head{align-items:flex-start}.fiat-env{font-size:9px}.fiat-bank-grid{grid-template-columns:1fr}}
+@media(max-width:420px){.fiat-grid,.fiat-form-grid{grid-template-columns:1fr}}

@@ -1,0 +1,28 @@
+/* Generated using AppDeploy UI skill */
+.reconciliation-panel{padding:28px;display:flex;flex-direction:column;gap:20px}
+.recon-heading{display:flex;align-items:center;gap:14px}
+.recon-icon{width:42px;height:42px;border-radius:13px;background:#243d30;color:#a8e0bf;display:grid;place-items:center}
+.recon-heading h2{margin:3px 0 4px;font-size:21px}
+.recon-heading p,.recon-import p,.recon-ledger-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.recon-kicker{font:11px 'DM Mono',monospace;letter-spacing:.12em;color:#a8d7b8}
+.recon-refresh{margin-left:auto;display:flex;align-items:center;gap:7px;background:#243329;border:1px solid var(--line);color:#dce9df;border-radius:9px;padding:9px 12px}
+.recon-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.recon-metrics>div{background:#131d17;border:1px solid var(--line);border-radius:12px;padding:15px}
+.recon-metrics span,.recon-import-title span{display:block;color:var(--muted);font-size:11px}
+.recon-metrics strong{display:block;margin-top:8px;font:600 20px 'DM Mono',monospace}
+.recon-import{border:1px solid var(--line);border-radius:13px;padding:18px;background:#151f19;display:flex;flex-direction:column;gap:12px}
+.recon-import-title{display:flex;align-items:center;gap:9px}.recon-import-title span{margin-left:auto}
+.recon-file{width:max-content;display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #52685a;border-radius:9px;color:#c7e8d1;cursor:pointer;font-size:13px}.recon-file input{display:none}
+.recon-import textarea{width:100%;background:#0e1711;border:1px solid var(--line);border-radius:9px;color:#e7eee8;padding:12px;resize:vertical;font:12px 'DM Mono',monospace}
+.recon-primary{background:#a8d9b8;color:#122019;border:0;border-radius:9px;padding:11px 14px;font-weight:800;align-self:flex-start}
+.recon-primary:disabled,.recon-refresh:disabled{opacity:.45;cursor:not-allowed}
+.recon-callout,.recon-notice,.recon-error{display:flex;align-items:flex-start;gap:10px;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.5}
+.recon-callout{background:#2a2419;color:#e4c58f}.recon-callout span{display:block;color:#b6a88c;margin-top:3px}
+.recon-notice{background:#1c3024;color:#b9e6c7}.recon-error{background:#351f1f;color:#ffc1b8}
+.recon-ledger-head{display:flex;align-items:center;justify-content:space-between}.recon-ledger-head h3{margin:0 0 4px;font-size:16px}
+.recon-tag{font:10px 'DM Mono',monospace;letter-spacing:.1em;color:#b5c8ba;border:1px solid var(--line);border-radius:20px;padding:6px 9px}
+.recon-table-wrap{overflow-x:auto}.recon-table{width:100%;border-collapse:collapse;font-size:12px}.recon-table th{text-align:left;color:var(--muted);font:10px 'DM Mono',monospace;letter-spacing:.08em;padding:10px;border-bottom:1px solid var(--line)}.recon-table td{padding:13px 10px;border-bottom:1px solid #26342b;white-space:nowrap}.recon-table td small{display:block;color:var(--muted);margin-top:4px;font-size:10px}
+.recon-status{border-radius:20px;padding:5px 8px;font-size:10px}.recon-status.settled{background:#1d3929;color:#a9dfbb}.recon-status.pending{background:#3a301e;color:#e9ca8c}.recon-status.review{background:#3c2525;color:#f0aaa1}
+.recon-evidence{color:#d9b87b;font-size:11px}.recon-empty{color:var(--muted);font-size:13px;padding:15px 0}
+.recon-disclaimer{border-left:3px solid #c69c5b;padding:10px 13px;color:#b6aa93;background:#211e17;font-size:12px;line-height:1.55}
+@media(max-width:760px){.reconciliation-panel{padding:18px}.recon-heading{align-items:flex-start;flex-wrap:wrap}.recon-refresh{margin-left:auto}.recon-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.recon-import-title{flex-wrap:wrap}.recon-import-title span{margin-left:0;width:100%}}
