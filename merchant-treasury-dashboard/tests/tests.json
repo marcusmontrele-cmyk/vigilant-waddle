@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Review and decide a treasury approval",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "approval queue visibility",
+      "explicit approve and decline controls",
+      "approval decision feedback",
+      "no funds move in demo mode"
+    ],
+    "description": "Verifies an operator can explicitly decide a queued treasury request and sees that the action is demo-only.",
+    "steps": [
+      "Open the Overview screen",
+      "Approve the Treasury rebalance request",
+      "Observe the confirmation message"
+    ],
+    "expected": "The request leaves the queue and a message confirms it was approved in the demo workspace with no funds moved."
+  },
+  {
+    "name": "Import and review a wallet-private transaction ledger",
+    "viewport": "desktop",
+    "covers": [
+      "reconciliation navigation",
+      "CSV file and pasted-text import",
+      "CSV header and row validation",
+      "wallet-authenticated owner-only API",
+      "per-wallet persistent transaction storage",
+      "duplicate transaction ID handling",
+      "source-status totals and exception visibility"
+    ],
+    "description": "Verifies a verified owner can import a CSV, retain records in their private ledger, and review source statuses without falsely asserting external settlement.",
+    "steps": [
+      "Connect and verify the authorized owner wallet on Base Mainnet",
+      "Open Reconciliation",
+      "Paste a CSV with the required six headers and two valid transaction rows",
+      "Validate and import to the private ledger",
+      "Refresh the page"
+    ],
+    "expected": "Both rows remain in the owner's private ledger after refresh, source-status totals are shown, and external evidence remains marked Not provided."
+  },
+  {
+    "name": "Reject malformed transaction CSV data",
+    "viewport": "mobile",
+    "covers": [
+      "invalid CSV header rejection",
+      "invalid amount and status rejection",
+      "visible import errors",
+      "no partial invalid import"
+    ],
+    "description": "Verifies malformed CSV input is rejected with a visible error and does not create partial records.",
+    "steps": [
+      "Open Reconciliation after owner wallet verification",
+      "Paste a CSV with a missing required header or invalid amount",
+      "Select Validate and import to private ledger"
+    ],
+    "expected": "A clear validation error is displayed and no invalid transaction is added."
+  },
+  {
+    "name": "Search, filter, and export transaction activity",
+    "viewport": "desktop",
+    "covers": [
+      "transaction search",
+      "status filtering",
+      "transaction CSV export"
+    ],
+    "description": "Verifies transaction activity can be narrowed by merchant and status and exported.",
+    "steps": [
+      "Open Transactions",
+      "Search for Juniper Market",
+      "Choose Pending in the status filter",
+      "Click Export"
+    ],
+    "expected": "Only matching pending Juniper Market activity is displayed and the exported CSV contains the six transaction columns."
+  },
+  {
+    "name": "Review Coinbase custody and fiat deposit safety gates",
+    "viewport": "mobile",
+    "covers": [
+      "Coinbase Custodial Wallets live configuration",
+      "Live API credential status",
+      "business approval status",
+      "authorized owner wallet allowlist",
+      "Base Mainnet wallet ownership verification",
+      "read-only account and balance access",
+      "fiat deposit Sandbox status",
+      "fiat deposit owner-only access",
+      "transfer and payment writes disabled",
+      "production approval gate"
+    ],
+    "description": "Verifies custody reads remain gated by owner verification and fiat deposits remain Sandbox-only pending Coinbase approval.",
+    "steps": [
+      "Open Custody using the sidebar",
+      "Review Coinbase Custody and Fiat Deposit sections",
+      "Confirm live transfers and payment writes remain disabled"
+    ],
+    "expected": "Live custody is read-only and fiat deposit workflows are Sandbox-only with production disabled."
+  }
+]
